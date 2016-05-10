@@ -1,5 +1,3 @@
 * Home
- 
-    * [[关于|About_US]]
-    * [[测试|Shome-by-JFinal]]
+    * [[前言|preface]]
    
