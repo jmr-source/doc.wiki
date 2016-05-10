@@ -1,2 +1,2 @@
-** [[JMR|home]]
-  ** [[前言|preface]]
+* [[JMR|home]]
+  * [[前言|preface]]
