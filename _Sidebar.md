@@ -1,3 +1,5 @@
 * [[JMR|Home]]
-  * [[前言|preface]]
+  * [[中文版|Home]]
+    * [[前言|preface]]
+  * [[English|Home]]
    
