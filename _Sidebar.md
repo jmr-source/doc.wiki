@@ -22,3 +22,11 @@
   * [[Jmr标签|head-template-tag]]
     * 嵌套标签
       * [[include - 嵌套模板|tag-include]]
+    * 常规标签
+      * [[get - 获取参数|tag-get]]
+      * [[set - 设置参数|tag-set]]
+      * [[if - 判断|tag-if]]
+      * [[elseif - 判断|tag-elseif]]
+      * [[else - 判断|tag-else]]
+      * [[for - 循环迭代|tag-for]]
+      * [[delimiter - 是否打印分割符|tag-delimiter]]
