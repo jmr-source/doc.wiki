@@ -3,3 +3,6 @@
   * [[体验之旅|head-experience-tour]]
     * [[Hello Jmr|HelloJmr]]
     * [[实战演示|demo]]
+  * [[模板|head-template]]
+    * [[概览|template-preface]]
+    * [[规范|head-template-standard]]
