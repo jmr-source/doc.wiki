@@ -15,3 +15,8 @@
       * [[&lt;%! %&gt; - 声明|script-declare]]
       * [[&lt;% %&gt; - 脚本|script-script]]
       * [[&lt;%= %&gt; - 表达式|script-expression]]
+    * [[内置对象|head-template-object]]
+      * [[out - 打印|out]]
+      * [[context - 参数容器|head-template-context]]
+        * [[var - 模板参数|template-var]]
+        * [[sessionVar - 全局参数|template-session-var]]
