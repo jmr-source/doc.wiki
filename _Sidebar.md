@@ -1,4 +1,4 @@
-* [[前言|preface]]
+﻿* [[前言|preface]]
 * [[体验之旅|head-experience-tour]]
   * [[Hello Jmr|HelloJmr]]
   * [[实战演示|demo]]
@@ -91,5 +91,4 @@
     * [[合并|task-type-merge]]
     * [[覆盖|task-type-overlay]]
 * [[常见问题解答|question-and-answer]]
-* [[安装与卸载|install-and-uninstall]]
 * [[安装与卸载|install-and-uninstall]]
