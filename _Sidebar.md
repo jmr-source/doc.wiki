@@ -30,3 +30,25 @@
       * [[else - 判断|tag-else]]
       * [[for - 循环迭代|tag-for]]
       * [[delimiter - 是否打印分割符|tag-delimiter]]
+    * 排版标签
+      * [[ws - 空格|tag-ws]]
+      * [[nl - 换行|tag-nl]]
+      * [[tab - 制表|tag-tab]]
+      * [[f - 格式化|tag-f]]
+    * 格式化标签
+      * [[f:date - 格式化时间|tag-f-date]]
+      * [[f:number - 格式化数字|tag-f-number]]
+    * 实体标签
+      * [[entity - 实体对象|tag-entity]]
+      * [[field - 字段|tag-field]]
+    * 合并标签
+      * [[m:insert - 插入|tag-m-insert]]
+      * [[m:update - 更新|tag-m-update]]
+    * xml标签
+      * [[xml - xml对象|tag-xml]]
+      * [[xml:get - 获取xml参数|tag-xml-get]]
+      * [[xml:set - 设置xml参数|tag-xml-set]]
+      * [[xml:if - xml判断|tag-xml-if]]
+      * [[xml:elseif - xml判断|tag-xml-elseif]]
+      * [[xml:else - xml判断|tag-xml-else]]
+      * [[xml:for - xml循环迭代|tag-xml-for]]
