@@ -92,3 +92,4 @@
     * [[覆盖|task-type-overlay]]
 * [[常见问题解答|question-and-answer]]
 * [[安装与卸载|install-and-uninstall]]
+* [[安装与卸载|install-and-uninstall]]
