@@ -28,7 +28,7 @@
 
 ![](image/demo-java6.png)
 
-进行模型转换（之前已设置了一个预设方案(plan)，如需详细了解，可以点击此处）  
+进行模型转换（之前已设置了一个预设方案(plan)，如需详细了解，可以<a href="demo-java-detailed1.html">点击此处</a>）  
 
 ![](image/demo-java7.png)
 
@@ -46,7 +46,7 @@
 
 ![](image/demo-java12.png)
 
-点击“任务”，设置“任务设定”的属性，然后勾选要运行的任务，接着点击“运行”（之前已设置模板，如需详细了解，可以点击此处）  
+点击“任务”，设置“任务设定”的属性，然后勾选要运行的任务，接着点击“运行”（之前已设置模板，如需详细了解，可以<a href="demo-java-detailed2.html">点击此处</a>）  
 
 ![](image/demo-java13.png)
 
