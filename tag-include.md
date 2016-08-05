@@ -35,16 +35,16 @@
 ![](image/include_main.png)
 
 <pre>
--嵌套模板-
+-头部嵌套模板-
 </pre>
-![](image/include_mail_template.png)
+![](image/include_head.png)
 
 <pre>
--Action-
+-尾部嵌套模板-
 </pre>
-![](image/include_mail_action.png)
+![](image/include_tail.png)
 
 <pre>
 -生成文件-
 </pre>
-![](image/include_mail_result.png)
+![](image/include_result.png)
