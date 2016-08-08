@@ -24,7 +24,7 @@
 设置变量的作用域
 
 <b>属性</b>
-ontext:设置变量到context中（默认）
+context:设置变量到context中（默认）
 session:设置变量到session中
 </pre>
 
