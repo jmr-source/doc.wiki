@@ -1,11 +1,9 @@
-<a href="head-tag-java.html">查看详情请点此</a>
-
 ### <div align="center">java:class - 得到类名</div> ###
-
 
 &lt;java:package&gt;
 <pre>
-得到java类或者接口的名称，来源是生成文件的名称
+得到java类或者接口的名称，来源是生成文件的名称。
+注意：根据java规则，生成java文件的文件名，和类名（接口名）必须一致。
 </pre>
 
 #### 属性 ####
@@ -29,8 +27,9 @@ context:设置参数到context中（默认）
 session:设置参数到session中
 </pre>
 
-#### 其它 ####
+#### 实例 ####
 
-<pre>
-根据java规则，生成java文件的文件名，和类名或者接口名必须一致。
-</pre>
+<a href="head-tag-java.html">详细例子请点此</a>
+
+
+

@@ -1,4 +1,4 @@
-# <div align="center">模板的艺术</div> #
+# <div align="center">模板</div> #
 
 ----------
 
@@ -10,7 +10,7 @@
 ● 在"指令"中，介绍了模板编译指令，导入指令还有注释的用法。
 ● 在"脚本标签"中，介绍了&lt;%! %&gt;,&lt;% %&gt;,&lt;%= %&gt;的原理和用法。
 ● 在"内置对象"中，介绍了out和context这2个内置对象。
-● 在"Jmr标签"中，例举了常用的jmr标签的用法。
+● 在"标签"中，例举了常用标签的用法。
 </pre>
 
 ###内容###
@@ -20,6 +20,6 @@
 * <a href="head-template-instruction.html">指令</a>
 * <a href="head-template-script.html">脚本标签</a>
 * <a href="head-template-object.html">内置对象</a>
-* <a href="head-template-tag.html">Jmr标签</a>
+* <a href="head-template-tag.html">标签</a>
 
 ----------

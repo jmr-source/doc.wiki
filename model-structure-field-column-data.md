@@ -241,9 +241,6 @@ data有2个属性name和value。
 
 object是entity，使用for标签遍历object.fields这个集合，在for标签中使用get获取field的属性。
 
-&lt;for&gt; var="object" value=
-</pre>
-
 ![](image/model-structure-field-column-data38.png)
 
 <pre>
@@ -252,8 +249,7 @@ object是entity，使用for标签遍历object.fields这个集合，在for标签�
 
 ![](image/model-structure-field-column-data43.png)
 
-此处例子是一个简化版的查询界面，在实战中完整的例子请阅读：
-<a href="demo-java-view.html">查询界面生成</a>。
+此处例子是一个简化版的查询界面，在实战中完整的例子请阅读：<a href="demo-java-view.html">查询界面生成</a>
 
 <pre>
 小贴士：代码提示可以找到需要的属性。

@@ -200,7 +200,7 @@ for field : object.fields object.isEdit
   elseif field.controlType == select
     --遍历field的data，
     for data : field.datas
-      --输出jsp标签<c:if>判断下拉框类型
+      --输出jsp标签&lt;c:if&gt;判断下拉框类型
       --输出data.name
       &lt;td&gt;data.name&lt;td/&gt;
   --如果字段的控件类型是日期

@@ -1,25 +1,19 @@
-# <div align="center">模板的艺术</div> #
+# <div align="center">任务</div> #
 
 ----------
 
 ###介绍###
 
 <pre>
-● 在"概览"中，您将了解模板的原理和结构。
-● 在"规范"中，对模板的命名规范有详细说明。
-● 在"指令"中，介绍了模板编译指令，导入指令还有注释的用法。
-● 在"脚本标签"中，介绍了&lt;%! %&gt;,&lt;% %&gt;,&lt;%= %&gt;的原理和用法。
-● 在"内置对象"中，介绍了out和context这2个内置对象。
-● 在"Jmr标签"中，例举了常用的jmr标签的用法。
+● 在"配置"中，可以了解如何配置任务。
+● 在"运行"中，可以了解如何运行任务，应对错误、回撤任务。
+● 在"合并"中，介绍了合并的用法，包括通用文件和Java文件的合并。
 </pre>
 
 ###内容###
 
-* <a href="template-preface.html">概览</a>
-* <a href="head-template-standard.html">规范</a>
-* <a href="head-template-instruction.html">指令</a>
-* <a href="head-template-script.html">脚本标签</a>
-* <a href="head-template-object.html">内置对象</a>
-* <a href="head-template-tag.html">Jmr标签</a>
+* <a href="task-set.html">配置</a>
+* <a href="task-run.html">运行</a>
+* <a href="task-merge">合并</a>
 
 ----------

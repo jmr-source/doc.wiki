@@ -18,4 +18,8 @@
 * <a href="tag-xml-else.html">xml:else - xml判断</a>
 * <a href="tag-xml-for.html">xml:for - xml循环迭代</a>
 
+###关联的标签###
+
+* <a href="tag-xml.html">xml - xml对象</a>
+
 ----------

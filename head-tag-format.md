@@ -15,7 +15,7 @@
 * <a href="tag-ws.html">ws - 空格</a>
 * <a href="tag-nl.html">nl - 换行</a>
 * <a href="tag-tab.html">tab - 制表</a>
-* <a href="tag-f-date.html">f:date - 格式化时间</a>
-* <a href="tag-f-number.html">f:number - 格式化数字</a>
+* <a href="tag-date.html">date - 格式化时间</a>
+* <a href="tag-number.html">number - 格式化数字</a>
 
 ----------

@@ -1,10 +1,8 @@
-<a href="head-tag-java.html">查看详情请点此</a>
-
 ### <div align="center">java:package - 得到包名</div> ###
 
 &lt;java:package&gt;
 <pre>
-得到java类的包名
+得到java类的包名，如果生成的路径不为java源文件夹，则输出为空字符串。
 </pre>
 
 #### 属性 ####
@@ -23,8 +21,6 @@ context:设置参数到context中（默认）
 session:设置参数到session中
 </pre>
 
-#### 其它 ####
+#### 实例 ####
 
-<pre>
-如果生成的路径不为java源文件夹，则输出为空字符串。
-</pre>
+<a href="head-tag-java.html">详细例子请点此</a>

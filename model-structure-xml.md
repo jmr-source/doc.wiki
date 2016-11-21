@@ -32,7 +32,7 @@ xml模型和entity模型不一样的是，entity模型是把数据库或者Java�
 
 ##<span id="2">xml的应用</span>##
 
-在模板中，使用<xml>标签调用模型
+在模板中，使用&lt;xml&gt;标签调用模型
 
 &lt;xml&gt;有2个属性 
  

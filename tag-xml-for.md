@@ -1,4 +1,4 @@
-# <div align="center">xml:iterator - xml循环迭代</div> #
+# <div align="center">xml:for - xml循环迭代</div> #
 
 &lt;xml:for&gt;
 <pre>
@@ -25,7 +25,7 @@
 
 <pre>
 <b>status（可选）</b>
-设置变量，存储循环信息</b>
+设置变量，存储循环信息
 符号    描述
 <b>count</b>   循环总次数
 <b>index</b>   当前循环索引

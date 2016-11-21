@@ -10,7 +10,7 @@
 
 ###内容###
 
-* <a href="tag-m-insert.html">m:insert - 插入</a>
-* <a href="tag-m-update.html">m:update - 更新</a>
+* <a href="tag-insert.html">insert - 插入</a>
+* <a href="tag-update.html">update - 更新</a>
 
 ----------

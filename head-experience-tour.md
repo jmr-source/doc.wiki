@@ -11,6 +11,5 @@
 ###内容###
 
 * <a href="HelloJmr.html">Hello Jmr!</a>
-* <a href="ui.html">界面与视图</a>
 
 ----------

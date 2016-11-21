@@ -1,4 +1,4 @@
-# <div align="center">menu(menu.jsp.jet) - 生成菜单栏链接<div> #
+# <div align="center">menu(menu.jsp.jet) - 生成菜单栏链接</div> #
 
 ## 功能描述 ##
 在项目左侧菜单栏生成链接。

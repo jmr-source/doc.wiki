@@ -1,4 +1,4 @@
-# <div align="center">struts(struts.xml.jet) - 添加action到struts中<div> #
+# <div align="center">struts(struts.xml.jet) - 添加action到struts中</div> #
 
 ## 功能描述 ##
 添加action到struts配置文件中。
