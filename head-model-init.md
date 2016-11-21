@@ -1,25 +1,17 @@
-# <div align="center">模型</div> #
+# <div align="center">预设</div> #
 
 ----------
 
 ###介绍###
 
 <pre>
-● 在"概览"中，您将了解模板的原理和结构。
-● 在"规范"中，对模板的命名规范有详细说明。
-● 在"指令"中，介绍了模板编译指令，导入指令还有注释的用法。
-● 在"脚本标签"中，介绍了&lt;%! %&gt;,&lt;% %&gt;,&lt;%= %&gt;的原理和用法。
-● 在"内置对象"中，介绍了out和context这2个内置对象。
-● 在"Jmr标签"中，例举了常用的jmr标签的用法。
+小伙伴们在转换模型后，还会手动修改自己的模型内容，以符合自己的业务需求。
+预设可以帮大家预先设置好属性、列和字段，省去了大量手动修改模型的时间。
 </pre>
 
 ###内容###
 
-* <a href="template-preface.html">概览</a>
-* <a href="head-template-standard.html">规范</a>
-* <a href="head-template-instruction.html">指令</a>
-* <a href="head-template-script.html">脚本标签</a>
-* <a href="head-template-object.html">内置对象</a>
-* <a href="head-template-tag.html">Jmr标签</a>
+* <a href="model-init-plan.html">预设方案</a>
+* <a href="model-init-mapping.html">映射和转换</a>
 
-----------
+

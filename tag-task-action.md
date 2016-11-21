@@ -1,8 +1,8 @@
 <a href="head-tag-task.html">查看详情请点此</a>
 
-### <div align="center">t:action - action类</div> ###
+### <div align="center">task:action - action类</div> ###
 
-&lt;t:action&gt;
+&lt;task:action&gt;
 <pre>
 得到任务的action类
 </pre>

@@ -1,8 +1,8 @@
 <a href="head-tag-task.html">查看详情请点此</a>
 
-### <div align="center">t:directory - 生成文件所在目录</div> ###
+### <div align="center">task:directory - 生成文件所在目录</div> ###
 
-&lt;t:directory&gt;
+&lt;task:directory&gt;
 <pre>
 得到任务的生成文件所在目录
 </pre>

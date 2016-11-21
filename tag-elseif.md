@@ -33,3 +33,25 @@
 false:保留输出值的前后空白字符（默认）
 true:删除输出值的前后空格（包括换行符）
 </pre>
+
+## 判断规则 ##
+
+类似于&lt;if&gt;，&lt;elseif&gt;根据表达式返回的是true，则执行elseif块内的内容，如果返回的是false，则跳过或者进入下个判断语句快（如&lt;elseif&gt;或&lt;else&gt;）。  
+
+不同的是，它不能作为第一个判断语句块，只能用&lt;if&gt;作为首个判断块。
+
+<pre>
+关于&lt;elseif&gt;的用法，请参考&lt;if&gt的用法;
+</pre>
+
+<pre>
+例子
+</pre>
+
+![](image/tag_elseif_out1.png)
+
+<pre>
+结果
+</pre>
+
+![](image/tag_elseif_out2.png)

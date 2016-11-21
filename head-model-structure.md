@@ -1,25 +1,19 @@
-# <div align="center">模型</div> #
+# <div align="center">模型结构</div> #
 
 ----------
 
 ###介绍###
 
-<pre>
-● 在"概览"中，您将了解模板的原理和结构。
-● 在"规范"中，对模板的命名规范有详细说明。
-● 在"指令"中，介绍了模板编译指令，导入指令还有注释的用法。
-● 在"脚本标签"中，介绍了&lt;%! %&gt;,&lt;% %&gt;,&lt;%= %&gt;的原理和用法。
-● 在"内置对象"中，介绍了out和context这2个内置对象。
-● 在"Jmr标签"中，例举了常用的jmr标签的用法。
-</pre>
+模型作为核心资产，我们可以不断修改完善它，只要改变模型，就能生成不同的代码，
+从而快速而灵活的应对需求变化。那么模型的结构有哪些呢？
 
-###内容###
+模型分为2种：
 
-* <a href="template-preface.html">概览</a>
-* <a href="head-template-standard.html">规范</a>
-* <a href="head-template-instruction.html">指令</a>
-* <a href="head-template-script.html">脚本标签</a>
-* <a href="head-template-object.html">内置对象</a>
-* <a href="head-template-tag.html">Jmr标签</a>
+* <a href="model-structure-entity.html">Entity</a> - 数据库和Java类都属于此类模型，它包含了以下属性：
+  * <a href="model-structure-property.html">property</a> - 属性
+  * <a href="model-structure-field.html">field</a> - 字段
+  * <a href="model-structure-data.html">data</a> - 字段数据
+  * <a href="model-structure-column.html">column</a> - 列
+* <a href="model-structure-xml.html">Xml</a> - Xml文件模型
 
 ----------

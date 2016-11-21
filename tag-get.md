@@ -54,12 +54,9 @@ false:保留输出值的前后空白字符（默认）
 true:删除输出值的前后空格（包括换行符）
 </pre>
 
-#### 用法详解 ####
+## 输出规则 ##
 
-##### &lt;get&gt;输出规则 #####
-
-以下的方式都可以输出"Hello Jmr!"，  
-四种方式本质上都是转换成out.write(Object object)
+以下的方式都可以输出"Hello Jmr!"，四种方式本质上都是转换成out.write(Object object)
 
 ![](image/new_jet_compare.png)
 
@@ -86,12 +83,12 @@ array因为没重写toString()方法，所以返回的是一个地址。
 ![](image/tag_get_out3.png)
 
 <pre>
-小贴士：在&lt;get&gt;的value的中，把鼠标放在上面，或者选中，可以提示出这个变量的值。
+小贴士：在&lt;get&gt;的value中，把鼠标放在上面，或者选中，可以提示出这个变量的值。
 </pre>
 
 ![](image/tag_get_out4.png)
 
-##### &lt;get&gt;获取值的来源和作用域 #####
+## 获取值的来源和作用域 ##
 
 从context和session中获取变量，那么如何设置变量存放到context和session中呢？
 
@@ -196,7 +193,7 @@ array因为没重写toString()方法，所以返回的是一个地址。
 
 ![](image/tag_get_from16.png)
 
-##### &lt;get&gt;的ognl使用方法 #####
+## ognl使用方法 ##
 
 get不仅可以获得变量值，还可以得到变量的Ognl属性和方法的值
 
@@ -257,3 +254,44 @@ Ognl methods:对象的方法
 
 <pre>选中需要的部分</pre>
 ![](image/tag_get_ognl8.png)
+
+## case使用方法 ##
+
+case能对得到的值进行大小写和单复数转换。
+
+<pre>
+在很多时候，需要对得到值进行大小写转换，头字母大小写转换，或者单复数转换。此时可以使用case
+
+以下例子中，我们设置一个变量class，首先我们要把class的头字母转换成大写，并且转成复数形式。
+所以在case中输入"headUpper|plural"，其中可以用“|”包含多个操作。
+而id和name只是在它的get方法中把头字母转成大写即可。
+</pre>
+
+![](image/tag_get_case1.png)
+
+<pre>
+结果
+</pre>
+
+![](image/tag_get_case2.png)
+
+
+## trim使用方法 ##
+
+trim是判断是否保留输出值的前后空白字符，默认false，也就是说原样输出所有字符。
+
+<pre>
+例子
+</pre>
+
+![](image/tag_get_trim1.png)
+
+<pre>
+结果
+</pre>
+
+![](image/tag_get_trim2.png)
+
+
+
+

@@ -1,8 +1,8 @@
 <a href="head-tag-task.html">查看详情请点此</a>
 
-### <div align="center">t:group - 模型组</div> ###
+### <div align="center">task:group - 模型组</div> ###
 
-&lt;t:group&gt;
+&lt;task:group&gt;
 <pre>
 得到任务的模型组名
 </pre>

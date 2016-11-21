@@ -1,25 +1,32 @@
-# <div align="center">模型</div> #
+# <div align="center">转换</div> #
 
 ----------
 
 ###介绍###
 
 <pre>
-● 在"概览"中，您将了解模板的原理和结构。
-● 在"规范"中，对模板的命名规范有详细说明。
-● 在"指令"中，介绍了模板编译指令，导入指令还有注释的用法。
-● 在"脚本标签"中，介绍了&lt;%! %&gt;,&lt;% %&gt;,&lt;%= %&gt;的原理和用法。
-● 在"内置对象"中，介绍了out和context这2个内置对象。
-● 在"Jmr标签"中，例举了常用的jmr标签的用法。
+模型作为核心资产，我们可以不断修改完善它，只要改变模型，就能生成不同的代码，
+从而快速而灵活的应对需求变化。那么我们怎么生成（转换）模型呢？
+当前的有3种方式，从数据库、从java类、从xml文件。
 </pre>
 
 ###内容###
 
-* <a href="template-preface.html">概览</a>
-* <a href="head-template-standard.html">规范</a>
-* <a href="head-template-instruction.html">指令</a>
-* <a href="head-template-script.html">脚本标签</a>
-* <a href="head-template-object.html">内置对象</a>
-* <a href="head-template-tag.html">Jmr标签</a>
+* <a href="model-db.html">数据库</a>
+* <a href="model-java.html">java类</a>
+* <a href="model-xml.html">xml</a>
+
+
+<pre>
+本节主要讲如何转换（生成）模型，模型的结构和如何应用模型请看下面内容：
+</pre>
+
+* <a href="head-model-structure.html">结构</a>
+  * <a href="model-structure-db.html">数据库</a>
+  * <a href="model-structure-java.html">java类</a>
+  * <a href="model-structure-xml.html">xml</a>
+* <a href="head-template-tag.html">标签</a>
+  * <a href="head-tag-entity.html">实体标签</a>
+  * <a href="head-tag-xml.html">xml标签</a>
 
 ----------

@@ -1,8 +1,8 @@
 <a href="head-tag-task.html">查看详情请点此</a>
 
-### <div align="center">t:mode - 生成文件模式</div> ###
+### <div align="center">task:mode - 生成文件模式</div> ###
 
-&lt;t:mode&gt;
+&lt;task:mode&gt;
 <pre>
 得到任务的生成文件模式
 </pre>

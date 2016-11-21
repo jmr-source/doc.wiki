@@ -1,8 +1,8 @@
 <a href="head-tag-task.html">查看详情请点此</a>
 
-### <div align="center">t:template - 模板路径</div> ###
+### <div align="center">task:template - 模板路径</div> ###
 
-&lt;t:template&gt;
+&lt;task:template&gt;
 <pre>
 得到任务的模板路径
 </pre>
