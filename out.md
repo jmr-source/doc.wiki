@@ -1,4 +1,4 @@
-# <div align="center">out 内置打印对象</div> #
+# <div align="center">out - 打印</div> #
 
 ----------
 

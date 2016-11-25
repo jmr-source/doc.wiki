@@ -62,8 +62,3 @@
 <pre>2）编辑器会自动把导入声明插入。</pre>  
  
 ![](image/import_java_auto.png)
-
-
-
-
-

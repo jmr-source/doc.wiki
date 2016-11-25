@@ -1,4 +1,4 @@
-# <div align="center">xml:get - 获取xml参数</div> #
+# <div align="center">xml:get - 获取xml变量</div> #
 
 &lt;xml:get&gt;
 <pre>

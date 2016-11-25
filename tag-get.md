@@ -1,4 +1,4 @@
-# <div align="center">get - 得到变量值</div> #
+# <div align="center">get - 获取变量</div> #
 
 &lt;get&gt;
 <pre>

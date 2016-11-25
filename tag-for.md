@@ -1,4 +1,4 @@
-# <div align="center">for - 循环</div> #
+# <div align="center">for - 循环迭代</div> #
 
 &lt;for&gt;
 <pre>

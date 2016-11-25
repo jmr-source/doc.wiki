@@ -1,4 +1,4 @@
-# <div align="center">set - 设置新变量</div> #
+# <div align="center">set - 设置变量</div> #
 
 &lt;set&gt;
 <pre>

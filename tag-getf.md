@@ -1,8 +1,8 @@
-# <div align="center">getf - 格式化字符串</div> #
+# <div align="center">getf - 格式化获取变量/div> #
 
 &lt;getf&gt;
 <pre>
-格式化替换字符串
+得到变量值格式化字符串
 </pre>
 
 #### 说明 ####

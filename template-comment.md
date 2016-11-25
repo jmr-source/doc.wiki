@@ -11,7 +11,7 @@
 
 ##<span id="1">模板注释</span>##
 
-格式：<font color="blue"><\!-- --> </font>
+格式：<font color="blue">&lt;%-- --%&gt;</font>
 
 注释块中的内容会被屏蔽，不会被用于生成。可用于单行注释，也可以多行注释。
 

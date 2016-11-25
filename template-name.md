@@ -20,7 +20,7 @@
 
 ![](image/jet_file_create.png)
 
-此处命名为hello.txt.jet。如果是生成java文件，就命名为*.java.jet，以此类推。
+此处命名为name.txt.jet。如果是生成java文件，就命名为*.java.jet，以此类推。
 
 ![](image/jet_file_name.png)
 
@@ -49,7 +49,6 @@
 
 生成的java编译类为
 
-
 ![](image/jet_declare_template_class.png)
 
 ----------
@@ -59,10 +58,12 @@
 * 明确了生成文件的类型
 * 模板语法着色会根据扩展名变化
   * java模板(如:entity.java.jet)
-   ![](image/template_java_name.png)
+  
+  ![](image/template_java_name.png)
  
   * xml/html/jsp模板(如:book.xml.jet)
-   ![](image/template_xml_name.png)
+
+  ![](image/template_xml_name.png)
    
 
 * 任务设置模板时自动填入文件名和扩展名

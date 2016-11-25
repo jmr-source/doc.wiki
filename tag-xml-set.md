@@ -1,4 +1,4 @@
-# <div align="center">xml:set - 设置Xml变量</div> #
+# <div align="center">xml:set - 设置xml变量</div> #
 
 &lt;xml:set&gt;
 <pre>

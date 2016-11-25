@@ -1,4 +1,4 @@
-# <div align="center">Hello Jmr!</div> #
+# <div align="center">Hello Jmr</div> #
 
 ----------
 
@@ -42,7 +42,7 @@ Jmr全称Jet Model Robotization：基于Jet模板引擎的自动化工具。
 
 ![](image/new_jmr_file.png)
 
-2）例子中，输入文件名gen。
+2）例子中，输入文件名template。
 
 ![](image/new_jmr_file_name.png)
 
