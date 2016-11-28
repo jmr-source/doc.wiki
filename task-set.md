@@ -121,7 +121,7 @@
 ![](image/task-set23.png)
 
 * Action：点击浏览选择Action，点击
-![](image/task-set26.png)或者![](image/task-set27.png)可以打开Action文件。关于Action的用法请阅读：<a href="model-action.html">Action</a>
+![](image/task-set26.png)或者![](image/task-set27.png)可以打开Action文件。关于Action的用法请阅读：<a href="action.html">Action</a>
 
 ![](image/task-set24.png)
 
@@ -140,14 +140,14 @@ Action必须选择父类是org.jmr.core.JmrActionSupport的类，对话框会自
 
 * 任务类型：选择好任务类型能够更方便的执行任务。
  * 新建：当文件不存在时为新建，执行任务，生成文件后会自动选择为覆盖。
- * 合并：文件中有合并标识的位置会被更新，其余部分不变。关于合并的详细内容请阅读：<a href="task-type-merge.html">合并使用</a>。
+ * 合并：文件中有合并标识的位置会被更新，其余部分不变。关于合并的详细内容请阅读：<a href="task-merge.html">合并使用</a>。
  * 覆盖：文件已经存在，执行任务替换掉文件的所有内容。
 
 ![](image/task-set31.png)
 
 第一次运行任务的状态是新建，接下来都是以合并和覆盖为主。
 
-例如，spring、struts这2个任务都是往配置文件中添加注册信息，menu是在左侧栏目的界面中添加新的链接，所以它们的模式都是合并，其余的都是覆盖。合并还有更多的运用，请阅读：<a href="task-type-merge.html">合并使用</a>。
+例如，spring、struts这2个任务都是往配置文件中添加注册信息，menu是在左侧栏目的界面中添加新的链接，所以它们的模式都是合并，其余的都是覆盖。合并还有更多的运用，请阅读：<a href="task-merge.html">合并使用</a>。
 
 ![](image/task-set32.png)
 

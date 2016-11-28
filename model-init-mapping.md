@@ -95,7 +95,6 @@ jdbcType即为jdbc类型，Jmr会转换成如下：
 * 搜索类型按钮：可以搜索出项目中包含的类型，暂时只支持搜索java类型。
 * 打开类型按钮：可以打开类型对应的源码，暂时只支持打开java源码。
 * 删除按钮：删除已经输入的类型。
-* 
 </pre>
 
 ![](image/model_init_mapping_mapping7.png)

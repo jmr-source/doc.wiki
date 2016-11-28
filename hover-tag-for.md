@@ -24,6 +24,15 @@
 </pre>
 
 <pre>
+<b>valueScope（可选）</b>
+变量的作用域
+
+<b>属性</b>
+context:从context中得到变量（默认）
+session:从session中得到变量
+</pre>
+
+<pre>
 <b>var（必须）</b>
 存储集合的遍历对象
 </pre>

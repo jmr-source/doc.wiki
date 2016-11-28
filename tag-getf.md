@@ -1,14 +1,15 @@
-# <div align="center">getf - 格式化获取变量/div> #
+# <div align="center">getf - 格式化获取变量</div> #
 
 &lt;getf&gt;
 <pre>
-得到变量值格式化字符串
+得到变量值格式化字符串。
+底层是调用java的方法MessageFormat.format(String pattern, Object... arguments)
 </pre>
 
 #### 说明 ####
 
 <pre>
-得到变量来替换掉字符串中占位符。
+得到变量来替换掉字符串中占位符。占位符为{0}、{1}、...、{n}
 </pre>
 
 #### 属性 ####
@@ -26,3 +27,11 @@
 context:从context中得到变量（默认）
 session:从session中得到变量
 </pre>
+
+#### 实例 ####
+
+getf的用法和get类似，可以参考get的使用方法：<a href="tag-get.html">get标签</a>但是getf可以使用多个变量。
+
+![](image/tag_getf1.png)
+
+
