@@ -3,8 +3,10 @@
 ##安装##
 
 ###下载地址###
-Jmr下载地址：<a>http://www.jmr-source.com/downloads/jmr_1.0.0/site.xml</a>
+Jmr下载地址：http://www.jmr-source.com/downloads/jmr_1.0.0/site.xml
 
+###操作系统###
+暂时只支持Windows，以后版本会陆续支持Mac、Linux等。
 
 ###适用版本###
 * Eclipse 4.2 ~ 4.6，包含各种版本都可以直接安装，如：
@@ -15,7 +17,7 @@ Jmr下载地址：<a>http://www.jmr-source.com/downloads/jmr_1.0.0/site.xml</a>
  * C/C++
  * JavaScript
  * 其它更多版本...
-* Eclipse 3.5 ~ 3.7，Java EE版本可直接安装。
+* Eclipse 3.5 ~ 3.7，Java EE版本可直接安装。其它版本需要自行安装WTP和GEF插件。
 * MyEclipse 9 10 2014 2015 2016。
 
 

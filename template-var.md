@@ -1,4 +1,4 @@
-# <div align="center">var - 变量</div> #
+# <div align="center">var - 模板变量</div> #
 
 ----------
 

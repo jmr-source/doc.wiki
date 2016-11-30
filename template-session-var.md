@@ -13,7 +13,7 @@
 
 context是内置的上下文对象，用来存放上下文的变量。
 
-var是context中设置的变量，如果一个任务有设置action，那它的生命周期只在当前任务的action和模板中传递，否则只存在于当前任务的模板中。关于var变量请阅读<a href="template-var.html">var - 变量</a>。
+var是context中设置的变量，如果一个任务有设置action，那它的生命周期只在当前任务的action和模板中传递，否则只存在于当前任务的模板中。关于var模板变量请阅读<a href="template-var.html">var - 模板变量</a>。
 
 <pre>
    任务：Action

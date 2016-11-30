@@ -30,8 +30,12 @@ session:从session中得到变量
 
 #### 实例 ####
 
-getf的用法和get类似，可以参考get的使用方法：<a href="tag-get.html">get标签</a>但是getf可以使用多个变量。
+getf的用法和get类似，可以参考get的使用方法：<a href="tag-get.html">get标签</a>。不同于get，getf不仅可以同时使用一到多个变量，而且可以使用站位符拼接内容，用法上更加灵活。
 
 ![](image/tag_getf1.png)
 
+<pre>
+运行结果：
+</pre>
 
+![](image/tag_getf2.png)

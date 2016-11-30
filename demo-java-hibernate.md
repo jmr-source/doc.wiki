@@ -47,7 +47,7 @@ Class：头字母大写的名称，可以作为类名或者需要头字母大写
 class：头字母小写的名称，可以作为头字母小写的部分，它的值是"book"。
 menu：界面菜单栏的名称，它的值是"book"。
 
-关于本demo的模型结构，详细内容请点击：<a href="demo-java-head-model-structure">模型结构</a>
+关于本demo的模型结构，详细内容请点击：<a href="demo-java-head-model-structure.html">模型结构</a>
 </pre>
 ![](image/demo-java-model3.png)
 
