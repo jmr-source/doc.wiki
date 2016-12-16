@@ -5,6 +5,14 @@
 ## 前言 ##
 Jmr如何运用到实际开发，如何给大家带来效率的提升和真实的价值，这才是大家最关心的。接下来通过一个实际Java Web项目来说明。
 
+----------
+
+###项目下载位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo-java</a>。
+* jmr.sql中可以导入到mysql数据库。
+* 登录地址：localhost:8080/jmr。
+
 ##具体内容##
 
 * <a href="demo-java-model.html">模型：</a>讲述项目的模型如何设计和预设方案

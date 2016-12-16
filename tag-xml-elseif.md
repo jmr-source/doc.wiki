@@ -23,6 +23,12 @@ and:与
 or:或
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 xml/elseif/elseif
+
 ## 判断规则 ##
 
 使用Xpath表达式判断Xml。在test中，输入Xpath表达式，表达式成立，则执行xml:if块内的内容，不成立，则跳过或者进入下个判断语句快（如&lt;xml:elseif&gt;或&lt;xml:else&gt;）。

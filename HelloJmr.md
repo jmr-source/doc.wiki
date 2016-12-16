@@ -13,6 +13,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/action/action.jmr.xml 任务中的 start/hello/hello
+
+----------
+
 ##<span id="1">Hello Jmr!</span>##
 
 Jmr全称Jet Model Robotization：基于Jet模板引擎的自动化工具。

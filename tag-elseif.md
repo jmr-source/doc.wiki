@@ -34,6 +34,12 @@ false:保留输出值的前后空白字符（默认）
 true:删除输出值的前后空格（包括换行符）
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 common/elseif/elseif
+
 ## 判断规则 ##
 
 类似于&lt;if&gt;，&lt;elseif&gt;根据表达式返回的是true，则执行elseif块内的内容，如果返回的是false，则跳过或者进入下个判断语句快（如&lt;elseif&gt;或&lt;else&gt;）。  

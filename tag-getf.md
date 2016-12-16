@@ -28,6 +28,12 @@ context:从context中得到变量（默认）
 session:从session中得到变量
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 format/getf/getf
+
 #### 实例 ####
 
 getf的用法和get类似，可以参考get的使用方法：<a href="tag-get.html">get标签</a>。不同于get，getf不仅可以同时使用一到多个变量，而且可以使用站位符拼接内容，用法上更加灵活。

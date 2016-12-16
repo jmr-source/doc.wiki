@@ -29,6 +29,12 @@ entity变量
 entity变量的字段（field）的id
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 model/field/field
+
 #### 实例 ####
 
 通过entity得到field

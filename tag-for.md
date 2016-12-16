@@ -79,6 +79,12 @@ true:已经有的重复内容仍然输出（默认）
 false:已经有的重复内容不再输出
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 common/for/for
+
 ## 循环规则 ##
 
 从value中得到集合并设置到var中，&lt;set&gt;的value的用法同&lt;get&gt;的value，  

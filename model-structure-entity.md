@@ -10,6 +10,12 @@
  * [Java类](#4)
 * [entity的应用](#5)
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/model/model.jmr.xml 任务中的 model/entity
+
 ## 本章子内容 ##
 
 * entity
@@ -304,7 +310,3 @@ name和chapter_name。
 * <a href="demo-java-entity.html">entity</a>
 * <a href="demo-java-hibernate.html">hibernate</a>
 * <a href="demo-java-spring.html">spring</a>
-
-
-
-

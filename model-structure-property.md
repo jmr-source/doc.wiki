@@ -8,6 +8,12 @@
 * [property的增删改和预设转换](#2)
 * [property的应用](#3)
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/model/model.jmr.xml 任务中的 model/field
+
 ## 阅读前需要了解的知识 ##
 
 #### 模型 ####

@@ -44,6 +44,12 @@ false:保留输出值的前后空白字符（默认）
 true:删除输出值的前后空格（包括换行符）
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 xml/get/get
+
 ## 使用方法 ##
 
 在select属性中，使用Xpath表达式得到xml的值。

@@ -8,6 +8,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/template/template.jmr.xml 任务中的 object/out/out
+
+----------
+
 ##<span id="1">作用与用法</span>##
 
 out是一个模板的内置java对象，用来输出java脚本中的类型对象到模板中。  

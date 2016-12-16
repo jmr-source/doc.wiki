@@ -47,6 +47,12 @@ true:删除输出值的前后空格（包括换行符）
 循环输出之间的分隔符
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 xml/for/for
+
 ## 循环规则 ##
 select属性中，使用Xpath表达式得到被遍历的Xml节点，在var属性中，设置遍历的对象。
 

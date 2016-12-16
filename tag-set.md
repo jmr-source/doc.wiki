@@ -47,6 +47,12 @@ context:从context中得到变量（默认）
 session:从session中得到变量
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 common/set
+
 ## 设置规则 ##
 
 从value中得到值设置到var中，&lt;set&gt;的value的用法同&lt;get&gt;的value，  

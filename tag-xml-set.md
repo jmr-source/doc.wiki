@@ -23,6 +23,12 @@
 设置新的变量
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 xml/set/set
+
 ## 使用方法 ##
 
 在select属性中，使用Xpath表达式得到xml的值，并在var属性中，设置新变量。

@@ -28,6 +28,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 format/tab/tab
+
+----------
+
 #### 实例演示 ####
 
 <pre>

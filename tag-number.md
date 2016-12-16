@@ -120,6 +120,10 @@ false:否，浮点数（默认）
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 format/number/number
+
 #### 实例演示 ####
 
 <pre>

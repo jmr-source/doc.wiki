@@ -10,6 +10,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/action/action.jmr.xml
+
+----------
+
 ##<span id="1">前言</span>##
 
 在jsp、asp、php发展的初期，很多项目都是没有前后台之分，大量的业务逻辑，数据库查询代码写在<%%>或<??>中，随着各种框架的发展，项目都会分成前后台，jsp、asp、php中只写和界面相关的代码，后台写业务逻辑、数据库查询。

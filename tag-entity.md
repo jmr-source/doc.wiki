@@ -30,6 +30,12 @@ entity模型的名称（通过name指定）
 entity模型的关系（通过relation指定）
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 model/entity/entity
+
 #### 实例 ####
 
 在模型中，有3个模型对象，分别来源于数据库、Java类和Xml文件。  

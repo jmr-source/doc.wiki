@@ -23,6 +23,12 @@
 
 ![](image/tag_task_message.png)
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 task/task/task
+
 ###实例演示###
 
 ----------

@@ -54,6 +54,12 @@ false:保留输出值的前后空白字符（默认）
 true:删除输出值的前后空格（包括换行符）
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 common/get
+
 ## 输出规则 ##
 
 以下的方式都可以输出"Hello Jmr!"，四种方式本质上都是转换成out.write(Object object)

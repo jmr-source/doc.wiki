@@ -9,6 +9,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/template/template.jmr.xml 任务中的 script/declare/declare
+
+----------
+
 ##<span id="1">格式与用法</span>##
 
 格式：<font color="blue"><%! %> </font>，在此可以声明模板的变量和函数，相当于类成员。

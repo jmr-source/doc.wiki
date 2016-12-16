@@ -9,6 +9,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/template/template.jmr.xml 任务中的 directive/import/import
+
+----------
+
 ##<span id="1">导入声明的需求</span>##
 
 我们知道，模板中是可以嵌入java脚本标签的，类似于jsp的java脚本势必有import的概念。

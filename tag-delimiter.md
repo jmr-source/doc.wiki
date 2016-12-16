@@ -23,6 +23,12 @@ true:当前这次循环运行分隔符（默认）
 false:当前这次循环不运行分隔符
 </pre>
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/tag/tag.jmr.xml 任务中的 common/delimiter/delimiter
+
 ## 用法 ##
 
 有没有使用delimiter标签的区别。以下是遍历数组1, 2, 3。

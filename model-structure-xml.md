@@ -7,6 +7,12 @@
 * [xml的结构](#1)
 * [xml的应用](#2)
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/model/model.jmr.xml 任务中的 model/xml/xml
+
 ## 阅读前需要了解的知识 ##
 
 #### 模型 ####

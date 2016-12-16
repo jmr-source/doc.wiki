@@ -9,6 +9,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/template/template.jmr.xml 任务中的 script/expression/expression
+
+----------
+
 ##<span id="1">格式与用法</span>##
 
 格式：<font color="blue"><%= %> </font>，输出值，这个值可以是个变量，字符串，数值，返回函数等，  

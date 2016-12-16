@@ -9,6 +9,12 @@
 
 ----------
 
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/template/template.jmr.xml 任务中的 object/context/var
+
+----------
+
 ##<span id="1">前言</span>##
 
 context是内置的上下文对象，用来存放上下文的变量。

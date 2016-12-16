@@ -12,6 +12,11 @@
  * [合并：@merge、@merge all、@merge include{}、@merge exclude{}](#7)
      * [body可使用通用的合并方式](#8)
 
+----------
+
+###例子位置：###
+
+* <a target="_blank" href="http://www.jmr-source.com/jmr_down.htm">demo</a>/task/merge.jmr.xml 任务中的 task
   
 ----------
 
