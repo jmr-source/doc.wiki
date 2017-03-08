@@ -101,8 +101,8 @@ Jmr可以通过读取数据库中的表和视图建立对应的模型。
 ![](image/model_db_default_model3.png)
 
 关于预设方案请阅读：  
-<a href="model-structure-db-entity.html#11">预设方案</a>  
-<a href="model-structure-db-entity.html#12">使用预设方案生成模型</a>
+<a href="model-init-plan.html#11">预设方案</a>  
+<a href="model-init-plan.html#12">使用预设方案生成模型</a>
 
 
 ## <span id="4">表(table)</span> ##
